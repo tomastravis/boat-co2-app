@@ -1,3 +1,8 @@
+> **Superseded:** this is the original R Shiny dissertation app. The rebuilt
+> Python + Angular version is live at https://boatco2.vercel.app
+> (repo: https://github.com/tomastravis/BOATCO2). This repo is kept as the
+> original artefact and is no longer maintained.
+
 # Boat CO2 App    <img src="https://github.com/tomastravis/boat-co2-app/blob/main/www/logo.png" alt="Logo" width="60" />
 
 ## Description
